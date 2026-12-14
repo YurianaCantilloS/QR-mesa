@@ -4,9 +4,9 @@ Buscador móvil de mesas para eventos. El invitado escribe su nombre, selecciona
 
 ## Vista previa
 
-![QR Mesa — Encuentra tu mesa con datos de ejemplo](vista-previa.svg)
+![Pantalla que asigna la mesa 7 a una invitada ficticia](vista-real.png)
 
-Vista ilustrada del software basada en su interfaz, con datos de ejemplo.
+Captura de la interfaz en ejecución con datos de demostración.
 
 ## Arquitectura y datos
 
